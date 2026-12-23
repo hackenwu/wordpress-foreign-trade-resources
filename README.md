@@ -1,6 +1,6 @@
 # WordPress 外贸建站资源导航
 
-> 精选 **142** 个 WordPress 外贸独立站（B2B 出口）建站资源，覆盖 **18** 个分类：主题、页面构建、WooCommerce、多语言、SEO / GEO、性能、安全、主机、分析、收款、邮件、工具、教程。
+> 精选 **143** 个 WordPress 外贸独立站（B2B 出口）建站资源，覆盖 **18** 个分类：主题、页面构建、WooCommerce、多语言、SEO / GEO、性能、安全、主机、分析、收款、邮件、工具、教程。
 
 用于解决一个问题：**做外贸独立站，该装什么、买什么、从哪里学。** 只收真正有用的，不收垃圾。
 
@@ -256,6 +256,7 @@
 | [Ahrefs Blog](https://ahrefs.com/blog/) | SEO / 内容营销博客 | SEO 教程 | Free |
 | [Search Engine Journal](https://www.searchenginejournal.com/) | SEO 行业新闻与教程 | SEO 新闻 | Free |
 | [Moz Blog](https://moz.com/blog) | SEO / 搜索营销博客 | SEO 教程 | Free |
+| [Mloun Blog](https://mloun.net/jiaocheng/) | SEO / 建站博客 | SEO 教程 | Free |
 | [美络云博客](https://mloun.cn/blog) | WordPress 外贸建站、SEO、GEO 中文教程 | 中文; 外贸建站 | Free |
 
 ## 服务商 Services
