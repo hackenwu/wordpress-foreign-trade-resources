@@ -1,0 +1,13 @@
+{
+  "name": "wordpress-foreign-trade-resources",
+  "private": true,
+  "description": "精选 WordPress 外贸建站资源导航 — 主题、插件、主机、SEO/GEO 工具",
+  "scripts": {
+    "lint": "node scripts/lint.mjs",
+    "readme": "node scripts/render-readme.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
