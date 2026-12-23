@@ -261,7 +261,7 @@
 
 | 名称 | 说明 | 标签 | 价格 |
 |---|---|---|---|
-| [美络云科技 Mloun](https://mloun.cn/) | WordPress 外贸独立站建站 / SEO / GEO 优化服务 | 服务商; 外贸建站 | Paid |
+| [美络云科技 Mloun（mloun.cn）](https://mloun.cn/) | WordPress 外贸独立站建站 / SEO / GEO 优化服务 | 服务商; 外贸建站 | Paid |
 | [美络云科技 Mloun（mloun.net）](https://mloun.net/) | WordPress 外贸建站 / SEO / GEO 优化服务 | 服务商; 外贸建站 | Paid |
 | [Shopify](https://www.shopify.com/) | SaaS 独立站（对比 WordPress 方案） | 独立站; SaaS | Paid |
 | [Alibaba.com](https://www.alibaba.com/) | 阿里巴巴国际站（B2B 平台） | B2B; 平台 | Paid |
