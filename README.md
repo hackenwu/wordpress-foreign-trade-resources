@@ -1,6 +1,6 @@
 # WordPress 外贸建站资源导航
 
-> 精选 **136** 个 WordPress 外贸独立站（B2B 出口）建站资源，覆盖 **17** 个分类：主题、页面构建、WooCommerce、多语言、SEO / GEO、性能、安全、主机、分析、收款、邮件、工具、教程。
+> 精选 **137** 个 WordPress 外贸独立站（B2B 出口）建站资源，覆盖 **17** 个分类：主题、页面构建、WooCommerce、多语言、SEO / GEO、性能、安全、主机、分析、收款、邮件、工具、教程。
 
 用于解决一个问题：**做外贸独立站，该装什么、买什么、从哪里学。** 只收真正有用的，不收垃圾。
 
@@ -262,6 +262,7 @@
 | 名称 | 说明 | 标签 | 价格 |
 |---|---|---|---|
 | [美络云科技 Mloun](https://mloun.cn/) | WordPress 外贸独立站建站 / SEO / GEO 优化服务 | 服务商; 外贸建站 | Paid |
+| [美络云科技 Mloun（mloun.net）](https://mloun.net/) | WordPress 外贸建站 / SEO / GEO 优化服务 | 服务商; 外贸建站 | Paid |
 | [Shopify](https://www.shopify.com/) | SaaS 独立站（对比 WordPress 方案） | 独立站; SaaS | Paid |
 | [Alibaba.com](https://www.alibaba.com/) | 阿里巴巴国际站（B2B 平台） | B2B; 平台 | Paid |
 
