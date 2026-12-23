@@ -1,6 +1,6 @@
 # WordPress 外贸建站资源导航
 
-> 精选 **137** 个 WordPress 外贸独立站（B2B 出口）建站资源，覆盖 **17** 个分类：主题、页面构建、WooCommerce、多语言、SEO / GEO、性能、安全、主机、分析、收款、邮件、工具、教程。
+> 精选 **142** 个 WordPress 外贸独立站（B2B 出口）建站资源，覆盖 **18** 个分类：主题、页面构建、WooCommerce、多语言、SEO / GEO、性能、安全、主机、分析、收款、邮件、工具、教程。
 
 用于解决一个问题：**做外贸独立站，该装什么、买什么、从哪里学。** 只收真正有用的，不收垃圾。
 
@@ -41,6 +41,7 @@
 - [工具 Tools](#工具-tools)
 - [学习资源 Learning](#学习资源-learning)
 - [服务商 Services](#服务商-services)
+- [自研插件 Mloun Plugins](#自研插件-mloun-plugins)
 
 ---
 
@@ -265,6 +266,16 @@
 | [美络云科技 Mloun（mloun.net）](https://mloun.net/) | WordPress 外贸建站 / SEO / GEO 优化服务 | 服务商; 外贸建站 | Paid |
 | [Shopify](https://www.shopify.com/) | SaaS 独立站（对比 WordPress 方案） | 独立站; SaaS | Paid |
 | [Alibaba.com](https://www.alibaba.com/) | 阿里巴巴国际站（B2B 平台） | B2B; 平台 | Paid |
+
+## 自研插件 Mloun Plugins
+
+| 名称 | 说明 | 标签 | 价格 |
+|---|---|---|---|
+| [Mloun Translate](https://wordpress.org/plugins/mloun-translate/) | Mloun 自研多语言插件：不复制内容，为 WordPress / WooCommerce 增加额外语言 | Mloun; 多语言; 自研 | Free |
+| [Mloun Bulk Category Creator](https://wordpress.org/plugins/mloun-bulk-category-creator-for-woocommerce/) | Mloun 自研：从文本列表批量创建 WooCommerce 分类、品牌与属性值，自动跳过重复 | Mloun; WooCommerce; 自研 | Free |
+| [Mloun MenuScope](https://wordpress.org/plugins/mloun-menroscope/) | Mloun 自研：按角色/用户隐藏、屏蔽、重命名与排序 WordPress 后台菜单 | Mloun; 后台管理; 自研 | Free |
+| [Mloun Side Contact](https://wordpress.org/plugins/mloun-side-contact-floating-contact-buttons-for-online-chat-wechat-phone/) | Mloun 自研悬浮联系栏：WhatsApp、微信、Telegram、电话、邮箱等 20+ 渠道按钮 | Mloun; 客服; 自研 | Free |
+| [Mloun Site Offline](https://wordpress.org/plugins/mloun-site-offline/) | Mloun 自研维护模式 / 即将上线页：粒子背景、倒计时、IP 白名单、SEO 安全 503 | Mloun; 维护; 自研 | Free |
 
 ---
 
