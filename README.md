@@ -191,7 +191,7 @@
 | [Kinsta](https://kinsta.com/) | Google Cloud 托管的 WordPress 主机 | 主机; 高性能 | Paid |
 | [WP Engine](https://wpengine.com/) | WordPress 专用托管服务商 | 主机; 托管 | Paid |
 | [SiteGround](https://www.siteground.com/) | WordPress 友好主机，性价比高 | 主机; 性价比 | Paid |
-| [Hostinger](https://www.hostinger.com/) | 低价主机/VPS，新站常见 | 主机; 低价 | Paid |
+| [Hostinger](https://www.hostinger.com?REFERRALCODE=1HACKEN33/) | 低价主机/VPS，新站常见 | 主机; 低价 | Paid |
 | [DigitalOcean](https://www.digitalocean.com/) | 云服务器 VPS（自建 WordPress） | VPS; 云服务器 | Paid |
 | [Vultr](https://www.vultr.com/) | 云服务器 VPS，多机房 | VPS; 云服务器 | Paid |
 | [Linode (Akamai)](https://www.linode.com/) | 云服务器 VPS | VPS; 云服务器 | Paid |
