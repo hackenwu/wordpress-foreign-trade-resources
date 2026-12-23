@@ -271,7 +271,7 @@
 
 1. Fork 本仓库
 2. 在 [`resources.csv`](./resources.csv) 末尾加一行：`Category,Name,URL,Description,Tags,Pricing`
-3. 提 PR —— 合并后 README 由 GitHub Actions 自动重新渲染
+3. 提 PR —— 合并后跑 npm run readme 重新渲染（也可配 GitHub Actions 自动执行）
 
 **收录标准**
 
