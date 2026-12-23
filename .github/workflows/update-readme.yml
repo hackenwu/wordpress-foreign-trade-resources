@@ -1,0 +1,37 @@
+name: Update README
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'resources.csv'
+      - 'scripts/**'
+      - '.github/workflows/update-readme.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Lint resources.csv
+        run: node scripts/lint.mjs
+      - name: Render README.md
+        run: node scripts/render-readme.mjs
+      - name: Commit README
+        run: |
+          if [ -n "$(git status --porcelain README.md)" ]; then
+            git config user.email "actions@github.com"
+            git config user.name "GitHub Action"
+            git add README.md
+            git commit -m "chore: update README from resources.csv"
+            git push
+          else
+            echo "README.md is up to date"
+          fi
